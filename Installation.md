@@ -24,3 +24,9 @@ yarn build
 ```
 
 This will build a production ready build, which you can now use your preferred web server to run it!
+
+If you do not wish to run through a web server and setup reverse proxies, there is a way to run it through the command line. You will need to edit your `vue.config.js` file to change the following to your domains:  
+`public` - must contain the URL of your Get5Vue instance.
+`target` - Under proxy, this must link back to your API. If it's running on the same machine, then this can be left as localhost. If not, adjust as need be. 
+
+Once this is complete, simply issue `yarn serve` in the directory, and it will spin up the web server. You can even set it as a service, and enable it on boot as well!
