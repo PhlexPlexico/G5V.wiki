@@ -1,4 +1,4 @@
-Since [Caddy](https://caddyserver.com/)can handle SSL and reverse proxy with ease, I figured I would give it a shot and make a small Caddyfile for setup. Follow the installation for your operating system, and get setup by following their [install guides](https://caddyserver.com/docs/install).
+Since [Caddy](https://caddyserver.com/) can handle SSL and reverse proxy with ease, I figured I would give it a shot and make a small Caddyfile for setup. Follow the installation for your operating system, and get setup by following their [install guides](https://caddyserver.com/docs/install).
 
 Next, is the Caddyfile for itself. To get something super basic and up and running (assuming you have G5API setup on the ports/etc), you can use the following Caddyfile. Simply create a new file called "Caddyfile" and adjust what is needed.
 
