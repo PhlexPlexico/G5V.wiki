@@ -3,7 +3,7 @@ Since [Caddy](https://caddyserver.com/)can handle SSL and reverse proxy with eas
 Next, is the Caddyfile for itself. To get something super basic and up and running (assuming you have G5API setup on the ports/etc), you can use the following Caddyfile. Simply create a new file called "Caddyfile" and adjust what is needed.
 
 ```
-HOSTNAME.COME
+HOSTNAME.COM
 root * /link/to/dist/folder/
 route /api/* {
     uri strip_prefix /api
