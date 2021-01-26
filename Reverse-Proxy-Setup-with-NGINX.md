@@ -77,4 +77,4 @@ Once this is done, try testing out your configuration (which is placed in `/etc/
 
 One other change that needs to be done is in the configuration in G5API. In the server block, make sure you set your `hostname`, `clientHome`, and `apiURL` to whatever your `server_name` is in the NGINX config.
 
-You may feel free to include your SSL certs by following many guides on google (such as the first hit, for [example](https://haydenjames.io/how-to-set-up-an-nginx-certbot/).
+You may feel free to include your SSL certs by following many guides on google, such as the first hit for [example](https://haydenjames.io/how-to-set-up-an-nginx-certbot/).
