@@ -8,6 +8,7 @@ root * /link/to/dist/folder/
 route /api/* {
     uri strip_prefix /api
     reverse_proxy 127.0.0.1:{API_PORT}
+    try_files {path} {path}/ /index.html?{query}
 }
 
 file_server
