@@ -6,12 +6,13 @@ Next, is the Caddyfile for itself. To get something super basic and up and runni
 HOSTNAME.COM
 root * /link/to/dist/folder/
 route /api/* {
-    uri strip_prefix /api
-    reverse_proxy 127.0.0.1:{API_PORT}
-    try_files {path} {path}/ /index.html?{query}
+	uri strip_prefix /api
+	reverse_proxy 127.0.0.1:{API_PORT}
 }
-
-file_server
+route {
+	file_server
+	try_files {path} {path}/ /index.html
+}
 ```
 
 With this done, you can run Caddy with specifying the Caddyfile, and you should be up and running!
