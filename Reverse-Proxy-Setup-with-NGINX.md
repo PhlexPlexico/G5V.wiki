@@ -45,7 +45,7 @@ server {
                 proxy_cache_bypass $http_upgrade;
         }
 
-        
+        # IF YOU'RE USING THE DOCKER IMAGE, THIS WILL HAVE TO BE UPDATED IN THE DOCKER IMAGE ITSELF. Do not put this on your reverse proxy.
         location / {
                 # First attempt to serve request as file, then
                 # as directory, then fall back to displaying a 404.
