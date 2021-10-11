@@ -15,4 +15,20 @@ route {
 }
 ```
 
+If you wish to have multiple domains on a single Caddy instance, that can be defined as such as well, per Caddy [directives](https://caddyserver.com/docs/caddyfile/concepts#structure)
+
+```
+hostname.com {
+    root * /link/to/dist/folder/
+    route /api/* {
+	    uri strip_prefix /api
+	    reverse_proxy 127.0.0.1:{API_PORT}
+    }
+    route {
+            try_files {path} {path}/ /index.html
+	    file_server
+    }
+}
+```
+
 With this done, you can run Caddy with specifying the Caddyfile, and you should be up and running!
