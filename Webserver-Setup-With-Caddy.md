@@ -10,8 +10,8 @@ route /api/* {
 	reverse_proxy 127.0.0.1:{API_PORT}
 }
 route {
+        try_files {path} {path}/ /index.html
 	file_server
-	try_files {path} {path}/ /index.html
 }
 ```
 
